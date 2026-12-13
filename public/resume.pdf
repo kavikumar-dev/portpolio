@@ -1,0 +1,119 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R /F3 7 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 6458 >>
+stream
+BT /F2 16 Tf 1 0 0 1 253.64 799.89 Tm (KAVIKUMAR M) Tj ET
+BT /F2 9.5 Tf 1 0 0 1 209.76 784.89 Tm (B.E. COMPUTER SCIENCE AND ENGINEERING) Tj ET
+BT /F1 8.8 Tf 1 0 0 1 87.14 771.89 Tm (8508388064   |   Kavi426411@gmail.com   |   linkedin.com/in/kavikumar-dev   |   github.com/kavikumar-dev) Tj ET
+BT /F2 10.5 Tf 1 0 0 1 42.00 753.89 Tm (PROFESSIONAL SUMMARY) Tj ET
+0.7 w 42 750.39 m 553.28 750.39 l S
+BT /F1 9.3 Tf 1 0 0 1 42.00 738.39 Tm (Final-year B.E. Computer Science and Engineering student with knowledge of Java, C, Python, and modern web) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 42.00 726.39 Tm (technologies. Familiar with frontend development, database management, and object-oriented programming. Seeking an) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 42.00 714.39 Tm (entry-level software development opportunity to apply technical knowledge, enhance problem-solving abilities, and) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 42.00 702.39 Tm (contribute to developing reliable and user-friendly software solutions.) Tj ET
+BT /F2 10.5 Tf 1 0 0 1 42.00 676.39 Tm (EDUCATION) Tj ET
+0.7 w 42 672.89 m 553.28 672.89 l S
+BT /F2 9.5 Tf 1 0 0 1 42.00 660.89 Tm (B.E. Computer Science and Engineering \(CGPA: 6.6\)) Tj ET
+BT /F2 9.5 Tf 1 0 0 1 510.53 660.89 Tm (2023\2262027) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 42.00 649.39 Tm (JP College of Engineering, Tenkasi) Tj ET
+BT /F2 9.5 Tf 1 0 0 1 42.00 636.39 Tm (Higher Secondary Education \(69.67%\)) Tj ET
+BT /F2 9.5 Tf 1 0 0 1 510.53 636.39 Tm (2021\2262022) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 42.00 624.89 Tm (Government Boys Higher Secondary School, Kadaiyanallur) Tj ET
+BT /F2 9.5 Tf 1 0 0 1 42.00 611.89 Tm (Secondary Education \(83.60%\)) Tj ET
+BT /F2 9.5 Tf 1 0 0 1 510.53 611.89 Tm (2019\2262020) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 42.00 600.39 Tm (Government High School, Idaikal) Tj ET
+BT /F2 10.5 Tf 1 0 0 1 42.00 582.39 Tm (TECHNICAL SKILLS) Tj ET
+0.7 w 42 578.89 m 553.28 578.89 l S
+BT /F2 9.2 Tf 1 0 0 1 42.00 566.89 Tm (Programming Languages:) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 147.80 566.89 Tm (Java, C, Python) Tj ET
+BT /F2 9.2 Tf 1 0 0 1 42.00 555.09 Tm (Web Technologies:) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 124.80 555.09 Tm (HTML, CSS, JavaScript, React) Tj ET
+BT /F2 9.2 Tf 1 0 0 1 42.00 543.29 Tm (Backend Framework:) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 129.40 543.29 Tm (Spring Boot) Tj ET
+BT /F2 9.2 Tf 1 0 0 1 42.00 531.49 Tm (Database:) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 88.00 531.49 Tm (MySQL) Tj ET
+BT /F2 9.2 Tf 1 0 0 1 42.00 519.69 Tm (Tools:) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 74.20 519.69 Tm (Git, GitHub, Visual Studio Code, Android Studio) Tj ET
+BT /F2 9.2 Tf 1 0 0 1 42.00 507.89 Tm (Core Subjects:) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 111.00 507.89 Tm (Object-Oriented Programming \(OOP\), Data Structures and Algorithms \(DSA\), Database Management Systems) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 42.00 496.09 Tm (\(DBMS\), Computer Networks, Cryptography) Tj ET
+BT /F2 10.5 Tf 1 0 0 1 42.00 470.29 Tm (PROJECTS) Tj ET
+0.7 w 42 466.79 m 553.28 466.79 l S
+BT /F2 9.5 Tf 1 0 0 1 42.00 454.79 Tm (1. ShieldHer \226 Women\222s Safety Application) Tj ET
+BT /F3 9 Tf 1 0 0 1 42.00 443.29 Tm (Technologies: Kotlin, Firebase, Google Maps SDK) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 45.00 431.79 Tm (\225) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 54.00 431.79 Tm (Designed a personal safety application focused on emergency assistance and location sharing.) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 45.00 420.29 Tm (\225) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 54.00 420.29 Tm (Planned an SOS alert mechanism to notify trusted contacts during emergencies.) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 45.00 408.79 Tm (\225) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 54.00 408.79 Tm (Explored location tracking and additional safety features to support emergency response.) Tj ET
+BT /F2 9.5 Tf 1 0 0 1 42.00 393.29 Tm (2. AlumniConnect \226 Alumni Networking Platform) Tj ET
+BT /F3 9 Tf 1 0 0 1 42.00 381.79 Tm (Status: Under Development) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 45.00 370.29 Tm (\225) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 54.00 370.29 Tm (Developing a platform to connect college students and alumni for career guidance, mentorship, and professional) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 54.00 358.79 Tm (network building.) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 45.00 347.29 Tm (\225) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 54.00 347.29 Tm (Planning dedicated features for alumni profiles, student networking, internship opportunities, and placement) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 54.00 335.79 Tm (guidance.) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 45.00 324.29 Tm (\225) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 54.00 324.29 Tm (Exploring Spring Boot and MySQL for backend services and structured data management.) Tj ET
+BT /F2 9.5 Tf 1 0 0 1 42.00 308.79 Tm (3. Responsive Personal Portfolio Website) Tj ET
+BT /F3 9 Tf 1 0 0 1 42.00 297.29 Tm (Technologies: HTML, CSS, JavaScript) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 45.00 285.79 Tm (\225) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 54.00 285.79 Tm (Designed a responsive portfolio website to showcase technical skills, educational qualifications, and projects.) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 45.00 274.29 Tm (\225) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 54.00 274.29 Tm (Focused on clean navigation, consistent styling, and accessibility across different screen sizes.) Tj ET
+BT /F2 10.5 Tf 1 0 0 1 42.00 248.79 Tm (CERTIFICATIONS) Tj ET
+0.7 w 42 245.29 m 553.28 245.29 l S
+BT /F1 9.2 Tf 1 0 0 1 45.00 233.29 Tm (\225) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 54.00 233.29 Tm (Fundamentals of Java Programming \226 Infosys Springboard) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 45.00 221.79 Tm (\225) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 54.00 221.79 Tm (Full Stack Development \226 IBM Skillsbuild) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 45.00 210.29 Tm (\225) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 54.00 210.29 Tm (Artificial Intelligence Fundamentals \226 IBM Skillsbuild) Tj ET
+BT /F2 10.5 Tf 1 0 0 1 42.00 184.79 Tm (ACHIEVEMENTS) Tj ET
+0.7 w 42 181.29 m 553.28 181.29 l S
+BT /F1 9.2 Tf 1 0 0 1 45.00 169.29 Tm (\225) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 54.00 169.29 Tm (First Place \226 College Department-Level Hackathon for the ShieldHer project.) Tj ET
+BT /F2 10.5 Tf 1 0 0 1 42.00 143.79 Tm (AREAS OF INTEREST) Tj ET
+0.7 w 42 140.29 m 553.28 140.29 l S
+BT /F1 9.2 Tf 1 0 0 1 42.00 128.29 Tm (Full Stack Development   |   Software Development   |   Frontend Development) Tj ET
+BT /F2 10.5 Tf 1 0 0 1 42.00 110.29 Tm (DECLARATION) Tj ET
+0.7 w 42 106.79 m 553.28 106.79 l S
+BT /F1 9.2 Tf 1 0 0 1 42.00 94.79 Tm (I hereby declare that the information provided above is true to the best of my knowledge and belief.) Tj ET
+BT /F2 9.5 Tf 1 0 0 1 501.03 76.79 Tm (KAVIKUMAR M) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Bold /Encoding /WinAnsiEncoding >>
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Italic /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000267 00000 n 
+0000006777 00000 n 
+0000006876 00000 n 
+0000006974 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+7074
+%%EOF
