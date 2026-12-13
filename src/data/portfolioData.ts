@@ -467,8 +467,8 @@ export const portfolioData: {
   codingProfiles: [
     {
       platform: 'LeetCode',
-      handle: '@kavikumar_dev',
-      url: 'https://leetcode.com',
+      handle: '@Kavikumar_M',
+      url: 'https://leetcode.com/u/Kavikumar_M/',
       primaryStat: '220+',
       primaryLabel: 'Problems Solved',
       secondaryStat: 'Easy / Medium / Hard • Java',
@@ -476,8 +476,8 @@ export const portfolioData: {
     },
     {
       platform: 'GeeksforGeeks',
-      handle: 'kavikumar_cse',
-      url: 'https://www.geeksforgeeks.org',
+      handle: '@kavi42m4se',
+      url: 'https://www.geeksforgeeks.org/profile/kavi42m4se',
       primaryStat: '140+',
       primaryLabel: 'DSA & CS Articles/Solved',
       secondaryStat: 'Trees, DP, Graphs & DBMS',
@@ -485,8 +485,8 @@ export const portfolioData: {
     },
     {
       platform: 'HackerRank',
-      handle: '@kavikumar_dev',
-      url: 'https://www.hackerrank.com',
+      handle: '@kavi426411',
+      url: 'https://www.hackerrank.com/profile/kavi426411',
       primaryStat: '5★',
       primaryLabel: 'Java & SQL Badges',
       secondaryStat: 'Problem Solving Certified',
